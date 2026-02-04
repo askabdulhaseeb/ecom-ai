@@ -1,1 +1,89 @@
-[]
+[
+  {
+    "id": "2ae2156b-c744-4f0f-9bed-c3775f3359ce",
+    "items": [
+      {
+        "productId": "prod-1",
+        "name": "iPhone 15 Pro",
+        "price": 999,
+        "quantity": 1
+      },
+      {
+        "productId": "prod-7",
+        "name": "AirPods Pro 2",
+        "price": 249,
+        "quantity": 2
+      }
+    ],
+    "customer": {
+      "name": "John Doe",
+      "email": "john@example.com",
+      "phone": "+1234567890",
+      "address": "123 Main St, New York, NY 10001"
+    },
+    "paymentMethod": "cod",
+    "subtotal": 1497,
+    "deliveryCharge": 50,
+    "total": 1547,
+    "status": "shipped",
+    "createdAt": "2026-02-04T17:00:24.809Z"
+  },
+  {
+    "id": "328799b4-876d-47d4-a379-77017d340465",
+    "items": [
+      {
+        "productId": "prod-4",
+        "name": "MacBook Air M3",
+        "price": 1299,
+        "quantity": 1
+      },
+      {
+        "productId": "prod-10",
+        "name": "Logitech MX Master 3S",
+        "price": 99,
+        "quantity": 1
+      }
+    ],
+    "customer": {
+      "name": "Jane Smith",
+      "email": "jane@example.com",
+      "phone": "+1987654321",
+      "address": "456 Oak Ave, Los Angeles, CA 90001"
+    },
+    "paymentMethod": "online",
+    "subtotal": 1398,
+    "deliveryCharge": 100,
+    "total": 1498,
+    "status": "pending",
+    "createdAt": "2026-02-04T17:00:51.138Z"
+  },
+  {
+    "id": "11d500df-66d8-4bec-94fb-1e5188bb335d",
+    "items": [
+      {
+        "productId": "prod-11",
+        "name": "Classic Cotton T-Shirt",
+        "price": 29,
+        "quantity": 3
+      },
+      {
+        "productId": "prod-12",
+        "name": "Slim Fit Denim Jeans",
+        "price": 79,
+        "quantity": 2
+      }
+    ],
+    "customer": {
+      "name": "John Doe",
+      "email": "john@example.com",
+      "phone": "+1234567890",
+      "address": "123 Main St, New York, NY 10001"
+    },
+    "paymentMethod": "cod",
+    "subtotal": 245,
+    "deliveryCharge": 50,
+    "total": 295,
+    "status": "pending",
+    "createdAt": "2026-02-04T17:00:53.685Z"
+  }
+]

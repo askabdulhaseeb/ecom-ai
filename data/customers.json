@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "id": "310f94d3-6478-4359-bf3b-2399e558e9a5",
+    "name": "John Doe",
+    "email": "john@example.com",
+    "phone": "+1234567890",
+    "address": "123 Main St, New York, NY 10001",
+    "totalOrders": 2,
+    "totalSpent": 1842,
+    "createdAt": "2026-02-04T17:00:24.810Z"
+  },
+  {
+    "id": "b204a984-26aa-461b-9a6f-b8e981e8ff61",
+    "name": "Jane Smith",
+    "email": "jane@example.com",
+    "phone": "+1987654321",
+    "address": "456 Oak Ave, Los Angeles, CA 90001",
+    "totalOrders": 1,
+    "totalSpent": 1498,
+    "createdAt": "2026-02-04T17:00:51.139Z"
+  }
+]

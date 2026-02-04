@@ -4,8 +4,10 @@
     "name": "iPhone 15 Pro",
     "description": "The latest iPhone with A17 Pro chip, titanium design, and advanced camera system. Features include 48MP main camera, USB-C, and Action button.",
     "price": 999,
-    "images": ["/uploads/iphone.jpg"],
-    "stock": 25,
+    "images": [
+      "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=500"
+    ],
+    "stock": 24,
     "categoryId": "cat-1",
     "subcategoryId": "sub-1-1",
     "deliveryCharge": null,
@@ -14,11 +16,43 @@
   },
   {
     "id": "prod-2",
+    "name": "Samsung Galaxy S24 Ultra",
+    "description": "Premium Android flagship with S Pen, 200MP camera, and AI-powered features. Titanium frame with stunning 6.8-inch display.",
+    "price": 1199,
+    "images": [
+      "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=500"
+    ],
+    "stock": 18,
+    "categoryId": "cat-1",
+    "subcategoryId": "sub-1-1",
+    "deliveryCharge": null,
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "prod-3",
+    "name": "Google Pixel 8 Pro",
+    "description": "Pure Android experience with Google Tensor G3 chip, exceptional camera with Magic Eraser, and 7 years of updates.",
+    "price": 899,
+    "images": [
+      "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=500"
+    ],
+    "stock": 30,
+    "categoryId": "cat-1",
+    "subcategoryId": "sub-1-1",
+    "deliveryCharge": null,
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "prod-4",
     "name": "MacBook Air M3",
     "description": "Supercharged by M3 chip. Up to 18 hours of battery life. Stunning Liquid Retina display. Lightweight and portable design.",
     "price": 1299,
-    "images": ["/uploads/macbook.jpg"],
-    "stock": 15,
+    "images": [
+      "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=500"
+    ],
+    "stock": 14,
     "categoryId": "cat-1",
     "subcategoryId": "sub-1-2",
     "deliveryCharge": 100,
@@ -26,12 +60,44 @@
     "updatedAt": "2024-01-15T10:00:00Z"
   },
   {
-    "id": "prod-3",
+    "id": "prod-5",
+    "name": "Dell XPS 15",
+    "description": "Premium Windows laptop with 15.6-inch OLED display, Intel Core i7, 16GB RAM, and NVIDIA graphics. Perfect for creators.",
+    "price": 1499,
+    "images": [
+      "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=500"
+    ],
+    "stock": 12,
+    "categoryId": "cat-1",
+    "subcategoryId": "sub-1-2",
+    "deliveryCharge": 100,
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "prod-6",
+    "name": "HP Spectre x360",
+    "description": "Convertible 2-in-1 laptop with 13.5-inch touchscreen, Intel Evo platform, and premium gem-cut design.",
+    "price": 1249,
+    "images": [
+      "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500"
+    ],
+    "stock": 8,
+    "categoryId": "cat-1",
+    "subcategoryId": "sub-1-2",
+    "deliveryCharge": 100,
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "prod-7",
     "name": "AirPods Pro 2",
     "description": "Active Noise Cancellation, Adaptive Audio, and Conversation Awareness. Personalized Spatial Audio with dynamic head tracking.",
     "price": 249,
-    "images": ["/uploads/airpods.jpg"],
-    "stock": 50,
+    "images": [
+      "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?w=500"
+    ],
+    "stock": 48,
     "categoryId": "cat-1",
     "subcategoryId": "sub-1-3",
     "deliveryCharge": null,
@@ -39,12 +105,59 @@
     "updatedAt": "2024-01-15T10:00:00Z"
   },
   {
-    "id": "prod-4",
+    "id": "prod-8",
+    "name": "Sony WH-1000XM5",
+    "description": "Industry-leading noise cancellation headphones with 30-hour battery life, crystal clear calls, and premium comfort.",
+    "price": 349,
+    "images": [
+      "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=500"
+    ],
+    "stock": 35,
+    "categoryId": "cat-1",
+    "subcategoryId": "sub-1-3",
+    "deliveryCharge": null,
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "prod-9",
+    "name": "Apple Watch Series 9",
+    "description": "Advanced health monitoring, bright always-on display, and seamless iPhone integration. Water resistant to 50m.",
+    "price": 399,
+    "images": [
+      "https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=500"
+    ],
+    "stock": 40,
+    "categoryId": "cat-1",
+    "subcategoryId": "sub-1-3",
+    "deliveryCharge": null,
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "prod-10",
+    "name": "Logitech MX Master 3S",
+    "description": "Premium wireless mouse with ultra-fast scrolling, ergonomic design, and quiet clicks. Works on any surface.",
+    "price": 99,
+    "images": [
+      "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=500"
+    ],
+    "stock": 59,
+    "categoryId": "cat-1",
+    "subcategoryId": "sub-1-3",
+    "deliveryCharge": null,
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "prod-11",
     "name": "Classic Cotton T-Shirt",
     "description": "Premium quality 100% cotton t-shirt. Comfortable fit, breathable fabric. Available in multiple colors.",
     "price": 29,
-    "images": ["/uploads/tshirt.jpg"],
-    "stock": 100,
+    "images": [
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500"
+    ],
+    "stock": 97,
     "categoryId": "cat-2",
     "subcategoryId": "sub-2-1",
     "deliveryCharge": null,
@@ -52,12 +165,59 @@
     "updatedAt": "2024-01-15T10:00:00Z"
   },
   {
-    "id": "prod-5",
+    "id": "prod-12",
+    "name": "Slim Fit Denim Jeans",
+    "description": "Modern slim fit jeans with stretch comfort. Dark wash finish, durable construction. Classic 5-pocket design.",
+    "price": 79,
+    "images": [
+      "https://images.unsplash.com/photo-1542272604-787c3835535d?w=500"
+    ],
+    "stock": 73,
+    "categoryId": "cat-2",
+    "subcategoryId": "sub-2-1",
+    "deliveryCharge": null,
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "prod-13",
+    "name": "Leather Bomber Jacket",
+    "description": "Genuine leather jacket with quilted lining. Classic bomber style with ribbed cuffs and hem. Timeless design.",
+    "price": 299,
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500"
+    ],
+    "stock": 20,
+    "categoryId": "cat-2",
+    "subcategoryId": "sub-2-1",
+    "deliveryCharge": null,
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "prod-14",
+    "name": "Formal Oxford Shirt",
+    "description": "Crisp cotton oxford shirt perfect for office or special occasions. Easy-iron fabric, classic fit.",
+    "price": 59,
+    "images": [
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=500"
+    ],
+    "stock": 45,
+    "categoryId": "cat-2",
+    "subcategoryId": "sub-2-1",
+    "deliveryCharge": null,
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "prod-15",
     "name": "Summer Floral Dress",
     "description": "Beautiful floral print dress perfect for summer. Lightweight fabric, flattering fit. Machine washable.",
     "price": 59,
-    "images": ["/uploads/dress.jpg"],
-    "stock": 3,
+    "images": [
+      "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=500"
+    ],
+    "stock": 55,
     "categoryId": "cat-2",
     "subcategoryId": "sub-2-2",
     "deliveryCharge": null,
@@ -65,15 +225,302 @@
     "updatedAt": "2024-01-15T10:00:00Z"
   },
   {
-    "id": "prod-6",
+    "id": "prod-16",
+    "name": "High-Waist Yoga Pants",
+    "description": "Ultra-soft leggings with 4-way stretch. High waistband for support, hidden pocket. Perfect for workout or casual wear.",
+    "price": 49,
+    "images": [
+      "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=500"
+    ],
+    "stock": 80,
+    "categoryId": "cat-2",
+    "subcategoryId": "sub-2-2",
+    "deliveryCharge": null,
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "prod-17",
+    "name": "Cashmere Sweater",
+    "description": "Luxuriously soft 100% cashmere sweater. Lightweight warmth, elegant drape. Dry clean only.",
+    "price": 189,
+    "images": [
+      "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=500"
+    ],
+    "stock": 25,
+    "categoryId": "cat-2",
+    "subcategoryId": "sub-2-2",
+    "deliveryCharge": null,
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "prod-18",
+    "name": "Silk Blouse",
+    "description": "Elegant silk blouse with subtle sheen. Relaxed fit, versatile styling. Perfect for office to evening.",
+    "price": 129,
+    "images": [
+      "https://images.unsplash.com/photo-1564257631407-4deb1f99d992?w=500"
+    ],
+    "stock": 30,
+    "categoryId": "cat-2",
+    "subcategoryId": "sub-2-2",
+    "deliveryCharge": null,
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "prod-19",
+    "name": "Kids Dinosaur Hoodie",
+    "description": "Fun dinosaur-themed hoodie for kids. Soft fleece lining, machine washable. Features cute dino spikes on hood.",
+    "price": 35,
+    "images": [
+      "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=500"
+    ],
+    "stock": 65,
+    "categoryId": "cat-2",
+    "subcategoryId": "sub-2-3",
+    "deliveryCharge": null,
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "prod-20",
+    "name": "Kids Rainbow Sneakers",
+    "description": "Colorful sneakers that light up with every step. Velcro straps for easy on/off. Non-slip rubber sole.",
+    "price": 45,
+    "images": [
+      "https://images.unsplash.com/photo-1555274175-75f79b09d5b8?w=500"
+    ],
+    "stock": 50,
+    "categoryId": "cat-2",
+    "subcategoryId": "sub-2-3",
+    "deliveryCharge": null,
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "prod-21",
     "name": "Modern Coffee Table",
     "description": "Sleek modern design coffee table with wooden top and metal legs. Perfect for contemporary living rooms.",
     "price": 199,
-    "images": ["/uploads/table.jpg"],
+    "images": [
+      "https://images.unsplash.com/photo-1532372320572-cda25653a26d?w=500"
+    ],
     "stock": 8,
     "categoryId": "cat-3",
     "subcategoryId": "sub-3-1",
     "deliveryCharge": 150,
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "prod-22",
+    "name": "Ergonomic Office Chair",
+    "description": "Fully adjustable office chair with lumbar support, breathable mesh back, and padded armrests. 5-year warranty.",
+    "price": 349,
+    "images": [
+      "https://images.unsplash.com/photo-1580480055273-228ff5388ef8?w=500"
+    ],
+    "stock": 15,
+    "categoryId": "cat-3",
+    "subcategoryId": "sub-3-1",
+    "deliveryCharge": 100,
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "prod-23",
+    "name": "Velvet Sofa 3-Seater",
+    "description": "Luxurious velvet sofa with deep cushioning. Solid wood frame, brass-finished legs. Statement piece for any room.",
+    "price": 899,
+    "images": [
+      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=500"
+    ],
+    "stock": 5,
+    "categoryId": "cat-3",
+    "subcategoryId": "sub-3-1",
+    "deliveryCharge": 200,
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "prod-24",
+    "name": "Bookshelf 5-Tier",
+    "description": "Industrial style bookshelf with metal frame and wooden shelves. Easy assembly, holds up to 50 lbs per shelf.",
+    "price": 129,
+    "images": [
+      "https://images.unsplash.com/photo-1594620302200-9a762244a156?w=500"
+    ],
+    "stock": 20,
+    "categoryId": "cat-3",
+    "subcategoryId": "sub-3-1",
+    "deliveryCharge": 80,
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "prod-25",
+    "name": "Abstract Canvas Art",
+    "description": "Hand-painted abstract artwork on premium canvas. Gallery wrapped, ready to hang. Each piece is unique.",
+    "price": 149,
+    "images": [
+      "https://images.unsplash.com/photo-1549887534-1541e9326642?w=500"
+    ],
+    "stock": 12,
+    "categoryId": "cat-3",
+    "subcategoryId": "sub-3-2",
+    "deliveryCharge": 30,
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "prod-26",
+    "name": "Ceramic Vase Set",
+    "description": "Set of 3 modern ceramic vases in complementary sizes. Matte finish, perfect for fresh or dried flowers.",
+    "price": 59,
+    "images": [
+      "https://images.unsplash.com/photo-1578500494198-246f612d3b3d?w=500"
+    ],
+    "stock": 35,
+    "categoryId": "cat-3",
+    "subcategoryId": "sub-3-2",
+    "deliveryCharge": null,
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "prod-27",
+    "name": "Woven Throw Blanket",
+    "description": "Cozy cotton throw blanket with decorative fringe. Machine washable, perfect for sofas or beds.",
+    "price": 49,
+    "images": [
+      "https://images.unsplash.com/photo-1580301762395-21ce84d00bc6?w=500"
+    ],
+    "stock": 45,
+    "categoryId": "cat-3",
+    "subcategoryId": "sub-3-2",
+    "deliveryCharge": null,
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "prod-28",
+    "name": "LED Table Lamp",
+    "description": "Modern LED lamp with adjustable brightness and color temperature. Touch control, USB charging port.",
+    "price": 79,
+    "images": [
+      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=500"
+    ],
+    "stock": 40,
+    "categoryId": "cat-3",
+    "subcategoryId": "sub-3-2",
+    "deliveryCharge": null,
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "prod-29",
+    "name": "Stainless Steel Cookware Set",
+    "description": "10-piece professional cookware set. Tri-ply construction, dishwasher safe. Includes pots, pans, and lids.",
+    "price": 299,
+    "images": [
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500"
+    ],
+    "stock": 18,
+    "categoryId": "cat-3",
+    "subcategoryId": "sub-3-3",
+    "deliveryCharge": 50,
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "prod-30",
+    "name": "Coffee Maker with Grinder",
+    "description": "Automatic drip coffee maker with built-in burr grinder. Programmable timer, 12-cup capacity, thermal carafe.",
+    "price": 179,
+    "images": [
+      "https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?w=500"
+    ],
+    "stock": 22,
+    "categoryId": "cat-3",
+    "subcategoryId": "sub-3-3",
+    "deliveryCharge": null,
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "prod-31",
+    "name": "Kitchen Knife Set",
+    "description": "7-piece German steel knife set with wooden block. Includes chef's knife, bread knife, utility knife, and more.",
+    "price": 149,
+    "images": [
+      "https://images.unsplash.com/photo-1593618998160-e34014e67546?w=500"
+    ],
+    "stock": 28,
+    "categoryId": "cat-3",
+    "subcategoryId": "sub-3-3",
+    "deliveryCharge": null,
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "prod-32",
+    "name": "Air Fryer XL",
+    "description": "Large capacity air fryer with digital controls. Cook healthier meals with up to 85% less oil. Easy clean basket.",
+    "price": 129,
+    "images": [
+      "https://images.unsplash.com/photo-1626509653291-18d9a934b9db?w=500"
+    ],
+    "stock": 3,
+    "categoryId": "cat-3",
+    "subcategoryId": "sub-3-3",
+    "deliveryCharge": null,
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "prod-33",
+    "name": "Stand Mixer Pro",
+    "description": "Professional 600W stand mixer with 6-quart bowl. Includes dough hook, flat beater, and wire whip.",
+    "price": 349,
+    "images": [
+      "https://images.unsplash.com/photo-1594385208974-2e75f8d7bb48?w=500"
+    ],
+    "stock": 10,
+    "categoryId": "cat-3",
+    "subcategoryId": "sub-3-3",
+    "deliveryCharge": 40,
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "prod-34",
+    "name": "Running Shoes Pro",
+    "description": "Lightweight running shoes with responsive cushioning. Breathable mesh upper, durable rubber outsole.",
+    "price": 129,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500"
+    ],
+    "stock": 55,
+    "categoryId": "cat-2",
+    "subcategoryId": "sub-2-1",
+    "deliveryCharge": null,
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "prod-35",
+    "name": "Wireless Charging Pad",
+    "description": "Fast 15W wireless charger compatible with all Qi devices. Sleek design, LED indicator, non-slip surface.",
+    "price": 39,
+    "images": [
+      "https://images.unsplash.com/photo-1591815302525-756a9bcc3425?w=500"
+    ],
+    "stock": 70,
+    "categoryId": "cat-1",
+    "subcategoryId": "sub-1-3",
+    "deliveryCharge": null,
     "createdAt": "2024-01-15T10:00:00Z",
     "updatedAt": "2024-01-15T10:00:00Z"
   }
