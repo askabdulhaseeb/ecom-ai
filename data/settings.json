@@ -1,0 +1,5 @@
+{
+  "defaultDeliveryCharge": 50,
+  "lowStockThreshold": 5,
+  "storeName": "My Store"
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "cat-1",
+    "name": "Electronics",
+    "subcategories": [
+      { "id": "sub-1-1", "name": "Smartphones" },
+      { "id": "sub-1-2", "name": "Laptops" },
+      { "id": "sub-1-3", "name": "Accessories" }
+    ]
+  },
+  {
+    "id": "cat-2",
+    "name": "Clothing",
+    "subcategories": [
+      { "id": "sub-2-1", "name": "Men" },
+      { "id": "sub-2-2", "name": "Women" },
+      { "id": "sub-2-3", "name": "Kids" }
+    ]
+  },
+  {
+    "id": "cat-3",
+    "name": "Home & Living",
+    "subcategories": [
+      { "id": "sub-3-1", "name": "Furniture" },
+      { "id": "sub-3-2", "name": "Decor" },
+      { "id": "sub-3-3", "name": "Kitchen" }
+    ]
+  }
+]
